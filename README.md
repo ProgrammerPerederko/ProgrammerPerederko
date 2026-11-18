@@ -36,7 +36,7 @@ I enjoy transforming operational problems into practical solutions: from data pi
 
 **Data, cloud and tools**
 
-<img src="https://skillicons.dev/icons?i= powerbi,aws,docker,git,github,vscode" alt="Data and development tools" />
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode" alt="Data and development tools" />
 
 </div>
 
